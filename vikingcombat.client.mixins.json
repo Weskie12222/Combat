@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.vikingcombat.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AvatarRenderStateMixin",
+		"AvatarRendererMixin",
+		"HumanoidModelMixin",
+		"ItemInHandRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

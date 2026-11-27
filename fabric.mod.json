@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "vikingcombat",
+	"version": "${version}",
+	"name": "Viking Combat",
+	"description": "New combo swing animations, finisher hits, war sounds and Viking weapons.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"icon": "assets/vikingcombat/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.vikingcombat.VikingCombatMod"],
+		"client": ["com.vikingcombat.client.VikingCombatClient"]
+	},
+	"mixins": [
+		{ "config": "vikingcombat.client.mixins.json", "environment": "client" }
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

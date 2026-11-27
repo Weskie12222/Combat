@@ -1,0 +1,26 @@
+{
+	"swing_light": {
+		"subtitle": "subtitles.vikingcombat.swing",
+		"sounds": [
+			"vikingcombat:swing_light"
+		]
+	},
+	"swing_heavy": {
+		"subtitle": "subtitles.vikingcombat.swing",
+		"sounds": [
+			"vikingcombat:swing_heavy"
+		]
+	},
+	"finisher": {
+		"subtitle": "subtitles.vikingcombat.finisher",
+		"sounds": [
+			"vikingcombat:finisher"
+		]
+	},
+	"war_horn": {
+		"subtitle": "subtitles.vikingcombat.war_horn",
+		"sounds": [
+			"vikingcombat:war_horn"
+		]
+	}
+}
